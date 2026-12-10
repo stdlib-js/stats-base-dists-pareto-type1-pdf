@@ -4,7 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-31)
+## Unreleased (2026-12-10)
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17210](https://github.com/stdlib-js/stdlib/issues/17210)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +24,7 @@
 
 <details>
 
+-   [`218a084`](https://github.com/stdlib-js/stdlib/commit/218a08402887537bac9fa9b0fd472702c35116d5) - **docs:** align return annotation [(#17211)](https://github.com/stdlib-js/stdlib/pull/17211) _(by Aditya Pandey)_
 -   [`112d4c3`](https://github.com/stdlib-js/stdlib/commit/112d4c3418ae3d444d14467e82c1264b188348c0) - **test:** migrate `stats/base/dists/pareto-type1/pdf` to ULP-based assertions [(#14902)](https://github.com/stdlib-js/stdlib/pull/14902) _(by Athan Reines)_
 -   [`eeae769`](https://github.com/stdlib-js/stdlib/commit/eeae769abe635aa7199ed3f0e84c922e37e17926) - **chore:** fix description and `dist` keyword [(#12455)](https://github.com/stdlib-js/stdlib/pull/12455) _(by Philipp Burckhardt)_
 -   [`b517ce1`](https://github.com/stdlib-js/stdlib/commit/b517ce16f647ffe2270573dff57755fe7ba69027) - **docs:** propagate description and example fixes in `stats/base/dists/*` [(#12132)](https://github.com/stdlib-js/stdlib/pull/12132) _(by Philipp Burckhardt)_
@@ -28,8 +41,9 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
+-   Aditya Pandey
 -   Athan Reines
 -   Philipp Burckhardt
 -   Vishal Gaikwad
